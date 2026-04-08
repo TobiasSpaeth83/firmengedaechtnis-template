@@ -1,0 +1,42 @@
+# ── Node Modules ──
+node_modules/
+package-lock.json
+
+# ── Sensible Daten (NIEMALS committen!) ──
+*zugangsdaten*
+*passwort*
+*password*
+*credentials*
+*.env
+.env.*
+
+# ── Temporäre Dateien ──
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+~*.docx
+~*.xlsx
+.~*
+
+# ── System-Dateien ──
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ── OneDrive / Sync Artefakte ──
+.tmp.drivedownload/
+.stfolder/
+.stignore
+*sync-conflict*
+
+# ── Claude Code lokale Config ──
+.claude/settings.local.json
+.mcp.json
+
+# ── Große Binärdateien (optional) ──
+# *.mp4
+# *.exe
+# *.msi
+# *.zip
